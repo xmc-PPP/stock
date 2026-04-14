@@ -1,0 +1,4 @@
+metric,value
+validation_sharpe,11.90856735130794
+test_sharpe,9.284111776778873
+train_steps,50000

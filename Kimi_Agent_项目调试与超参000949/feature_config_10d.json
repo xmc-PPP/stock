@@ -1,0 +1,138 @@
+{
+  "stock_code": "000949",
+  "stock_name": "新乡化纤",
+  "feature_version": "10d_18dim",
+  "seq_length": 10,
+  "n_features": 18,
+  "feature_names": [
+    "return_10d",
+    "return_5d",
+    "return_3d",
+    "return_1d",
+    "rsi_10",
+    "macd_fast",
+    "bb_position",
+    "volatility_10d",
+    "volume_ratio",
+    "turnover_spike",
+    "cmf_10",
+    "pe_change_10d",
+    "pb_change_10d",
+    "position_ratio",
+    "cash_ratio",
+    "drawdown_10d",
+    "sharpe_10d",
+    "market_regime"
+  ],
+  "scaled_feature_names": [
+    "return_10d_scaled",
+    "return_5d_scaled",
+    "return_3d_scaled",
+    "return_1d_scaled",
+    "rsi_10_scaled",
+    "macd_fast_scaled",
+    "bb_position_scaled",
+    "volatility_10d_scaled",
+    "volume_ratio_scaled",
+    "turnover_spike_scaled",
+    "cmf_10_scaled",
+    "pe_change_10d_scaled",
+    "pb_change_10d_scaled",
+    "position_ratio_scaled",
+    "cash_ratio_scaled",
+    "drawdown_10d_scaled",
+    "sharpe_10d_scaled",
+    "market_regime_scaled"
+  ],
+  "window_size": 60,
+  "sigma_threshold": 3,
+  "data_split": {
+    "train": {
+      "start": "1999-11-03",
+      "end": "2023-12-29",
+      "n_samples": 5857
+    },
+    "val": {
+      "start": "2024-01-02",
+      "end": "2024-12-31",
+      "n_samples": 242
+    },
+    "test": {
+      "start": "2025-01-02",
+      "end": "2026-04-14",
+      "n_samples": 308
+    }
+  },
+  "feature_groups": {
+    "price_momentum": [
+      "return_10d",
+      "return_5d",
+      "return_3d",
+      "return_1d"
+    ],
+    "technical_indicators": [
+      "rsi_10",
+      "macd_fast",
+      "bb_position",
+      "volatility_10d"
+    ],
+    "volume_price": [
+      "volume_ratio",
+      "turnover_spike",
+      "cmf_10"
+    ],
+    "valuation_change": [
+      "pe_change_10d",
+      "pb_change_10d"
+    ],
+    "position_status": [
+      "position_ratio",
+      "cash_ratio",
+      "drawdown_10d",
+      "sharpe_10d",
+      "market_regime"
+    ]
+  },
+  "scaler_params": {
+    "mean": [
+      0.011862049893007084,
+      0.0075833477281755934,
+      0.0034731879868324846,
+      0.0037119251126379515,
+      0.008697053788148465,
+      0.08771008557319628,
+      0.00032493112796907434,
+      0.006373404797257736,
+      -0.014162770549457313,
+      -0.007261382972698302,
+      -0.0014541154471787597,
+      0.04150210526561671,
+      0.010850277304855835,
+      -0.0077863694387261505,
+      -0.006632041947659812,
+      -0.013917206184922551,
+      -0.008044833770695902,
+      0.009231345986118118
+    ],
+    "scale": [
+      1.0947391911801945,
+      1.0354457445846539,
+      1.0058632061797623,
+      0.9756083157634728,
+      1.1340893952755169,
+      1.16738741911526,
+      1.0287255136062043,
+      1.1651494876398047,
+      0.9324727236246617,
+      0.9375930314688974,
+      0.9990178492303099,
+      1.1164173004520468,
+      1.0972162715664187,
+      1.190720786016355,
+      1.0108920500463299,
+      1.068034002452473,
+      1.0794648083445588,
+      1.0788203838891222
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ppo_model_path": "/mnt/okcomputer/output/models/ppo_lstm_10d_best.zip",
+  "a2c_model_path": "/mnt/okcomputer/output/models/a2c_10d_000949.zip",
+  "dqn_model_path": "/mnt/okcomputer/output/models/dqn_10d_000949_best.pt",
+  "rolling_window": 10,
+  "sharpe_threshold_low": 0.3,
+  "sharpe_penalty_weight": 0.1,
+  "volatilty_spike_threshold": 0.5,
+  "volatility_lookback": 20,
+  "initial_weights": {
+    "ppo": 0.33,
+    "a2c": 0.33,
+    "dqn": 0.34
+  }
+}

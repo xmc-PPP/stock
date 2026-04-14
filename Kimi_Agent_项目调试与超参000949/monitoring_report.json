@@ -1,0 +1,56 @@
+{
+  "generated_at": "2026-04-14T15:34:34.091715",
+  "active_model": {
+    "version_id": "v20260414_153434",
+    "created_at": "2026-04-14T15:34:34.089597",
+    "sharpe_ratio": 1.0,
+    "max_drawdown": 0.03,
+    "win_rate": 0.58,
+    "file_path": "/mnt/okcomputer/output/models/model_v20260414_153434.pkl",
+    "is_active": true,
+    "parent_version": null
+  },
+  "performance_summary": {
+    "latest_metrics": {
+      "date": "2025-02-20",
+      "sharpe_ratio": 45.643452662237664,
+      "max_drawdown": 0.0,
+      "win_rate": 1.0,
+      "profit_loss_ratio": Infinity,
+      "cumulative_return": 0.0047818713212266495,
+      "daily_returns": [
+        0.0005196434542854773,
+        0.00044572729365266337,
+        0.0006570796021719818,
+        0.0008152146554650056,
+        0.0005105763249463077,
+        0.00032913358561195266,
+        0.00037525591677271906,
+        0.00017501118569138532,
+        0.0004473722832862824,
+        0.0004967358838799725
+      ]
+    },
+    "metrics_count": 30
+  },
+  "drift_summary": {
+    "total_detections": 0
+  },
+  "retrain_summary": {
+    "total_triggers": 30,
+    "pending_triggers": 23,
+    "completed_triggers": 7
+  },
+  "version_history": [
+    {
+      "version_id": "v20260414_153434",
+      "created_at": "2026-04-14T15:34:34.089597",
+      "sharpe_ratio": 1.0,
+      "max_drawdown": 0.03,
+      "win_rate": 0.58,
+      "file_path": "/mnt/okcomputer/output/models/model_v20260414_153434.pkl",
+      "is_active": true,
+      "parent_version": null
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+timestamp,model,train_sharpe,val_sharpe,test_sharpe,train_return,val_return,test_return,learning_rate,gamma,n_steps,ent_coef,vf_coef,max_grad_norm,hidden_dims,total_timesteps
+2026-04-14 15:18:48,A2C,0.31715585112014544,0.8903032022531459,0.15481085191496946,2.039532802812523,0.34190215185394074,0.0022866714729074737,0.0007,0.95,5,0.001,0.5,0.5,"[128, 64]",20000

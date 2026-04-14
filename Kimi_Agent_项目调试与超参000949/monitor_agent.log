@@ -1,0 +1,243 @@
+2026-04-14 15:34:28,279 - MonitorAgent - INFO - 监控Agent初始化完成
+2026-04-14 15:34:28,568 - MonitorAgent - INFO - 加载特征数据: 6407 行, 180 特征
+2026-04-14 15:34:28,578 - MonitorAgent - INFO - 设置参考数据: 5857 样本
+2026-04-14 15:34:28,578 - MonitorAgent - INFO - ============================================================
+2026-04-14 15:34:28,578 - MonitorAgent - INFO - 开始监控周期演示
+2026-04-14 15:34:28,578 - MonitorAgent - INFO - ============================================================
+2026-04-14 15:34:28,582 - MonitorAgent - WARNING - 夏普比率 0.0000 低于阈值 0.5
+2026-04-14 15:34:28,582 - MonitorAgent - WARNING - 胜率 0.00% 低于目标 55.00%
+2026-04-14 15:34:28,582 - MonitorAgent - WARNING - 盈亏比 0.0000 低于目标 1.5
+2026-04-14 15:34:28,745 - MonitorAgent - WARNING - 检测到数据漂移! KL散度: 19.7408, 漂移特征数: 180
+2026-04-14 15:34:28,746 - MonitorAgent - WARNING - 触发再训练: data_drift, 值: 19.7408
+2026-04-14 15:34:28,748 - MonitorAgent - INFO - 开始再训练: trigger_20260414_153428
+2026-04-14 15:34:28,749 - MonitorAgent - INFO - 创建新版本: v20260414_153428, 夏普比率: 1.0000
+2026-04-14 15:34:28,750 - MonitorAgent - INFO - 再训练完成: trigger_20260414_153428, 新版本: v20260414_153428
+2026-04-14 15:34:28,752 - MonitorAgent - WARNING - 夏普比率 -282.2705 低于阈值 0.5
+2026-04-14 15:34:28,752 - MonitorAgent - WARNING - 胜率 0.00% 低于目标 55.00%
+2026-04-14 15:34:28,752 - MonitorAgent - WARNING - 盈亏比 0.0000 低于目标 1.5
+2026-04-14 15:34:28,903 - MonitorAgent - WARNING - 检测到数据漂移! KL散度: 19.7404, 漂移特征数: 180
+2026-04-14 15:34:28,905 - MonitorAgent - WARNING - 触发再训练: data_drift, 值: 19.7404
+2026-04-14 15:34:28,906 - MonitorAgent - INFO - 开始再训练: trigger_20260414_153428
+2026-04-14 15:34:28,907 - MonitorAgent - INFO - 创建新版本: v20260414_153428, 夏普比率: 1.0000
+2026-04-14 15:34:28,908 - MonitorAgent - INFO - 再训练完成: trigger_20260414_153428, 新版本: v20260414_153428
+2026-04-14 15:34:28,910 - MonitorAgent - WARNING - 夏普比率 -224.9302 低于阈值 0.5
+2026-04-14 15:34:28,910 - MonitorAgent - WARNING - 胜率 0.00% 低于目标 55.00%
+2026-04-14 15:34:28,910 - MonitorAgent - WARNING - 盈亏比 0.0000 低于目标 1.5
+2026-04-14 15:34:29,068 - MonitorAgent - WARNING - 检测到数据漂移! KL散度: 19.7401, 漂移特征数: 180
+2026-04-14 15:34:29,070 - MonitorAgent - WARNING - 触发再训练: data_drift, 值: 19.7401
+2026-04-14 15:34:29,071 - MonitorAgent - INFO - 开始再训练: trigger_20260414_153429
+2026-04-14 15:34:29,073 - MonitorAgent - INFO - 创建新版本: v20260414_153429, 夏普比率: 1.0000
+2026-04-14 15:34:29,074 - MonitorAgent - INFO - 再训练完成: trigger_20260414_153429, 新版本: v20260414_153429
+2026-04-14 15:34:29,075 - MonitorAgent - WARNING - 夏普比率 -248.8877 低于阈值 0.5
+2026-04-14 15:34:29,075 - MonitorAgent - WARNING - 胜率 0.00% 低于目标 55.00%
+2026-04-14 15:34:29,076 - MonitorAgent - WARNING - 盈亏比 0.0000 低于目标 1.5
+2026-04-14 15:34:29,226 - MonitorAgent - WARNING - 检测到数据漂移! KL散度: 19.7398, 漂移特征数: 180
+2026-04-14 15:34:29,230 - MonitorAgent - WARNING - 触发再训练: data_drift, 值: 19.7398
+2026-04-14 15:34:29,232 - MonitorAgent - INFO - 开始再训练: trigger_20260414_153429
+2026-04-14 15:34:29,264 - MonitorAgent - INFO - 删除旧版本文件: /mnt/okcomputer/output/models/model_v20260414_153428.pkl
+2026-04-14 15:34:29,265 - MonitorAgent - INFO - 创建新版本: v20260414_153429, 夏普比率: 1.0000
+2026-04-14 15:34:29,266 - MonitorAgent - INFO - 再训练完成: trigger_20260414_153429, 新版本: v20260414_153429
+2026-04-14 15:34:29,268 - MonitorAgent - WARNING - 夏普比率 -271.2435 低于阈值 0.5
+2026-04-14 15:34:29,268 - MonitorAgent - WARNING - 胜率 0.00% 低于目标 55.00%
+2026-04-14 15:34:29,268 - MonitorAgent - WARNING - 盈亏比 0.0000 低于目标 1.5
+2026-04-14 15:34:29,419 - MonitorAgent - WARNING - 检测到数据漂移! KL散度: 19.7394, 漂移特征数: 180
+2026-04-14 15:34:29,434 - MonitorAgent - WARNING - 触发再训练: data_drift, 值: 19.7394
+2026-04-14 15:34:29,436 - MonitorAgent - INFO - 开始再训练: trigger_20260414_153429
+2026-04-14 15:34:29,437 - MonitorAgent - INFO - 创建新版本: v20260414_153429, 夏普比率: 1.0000
+2026-04-14 15:34:29,438 - MonitorAgent - INFO - 再训练完成: trigger_20260414_153429, 新版本: v20260414_153429
+2026-04-14 15:34:29,440 - MonitorAgent - WARNING - 夏普比率 -286.8260 低于阈值 0.5
+2026-04-14 15:34:29,440 - MonitorAgent - WARNING - 最大回撤 5.11% 超过阈值 5.00%
+2026-04-14 15:34:29,440 - MonitorAgent - WARNING - 胜率 0.00% 低于目标 55.00%
+2026-04-14 15:34:29,440 - MonitorAgent - WARNING - 盈亏比 0.0000 低于目标 1.5
+2026-04-14 15:34:29,590 - MonitorAgent - WARNING - 检测到数据漂移! KL散度: 19.6844, 漂移特征数: 180
+2026-04-14 15:34:29,592 - MonitorAgent - WARNING - 触发再训练: data_drift, 值: 19.6844
+2026-04-14 15:34:29,594 - MonitorAgent - INFO - 开始再训练: trigger_20260414_153429
+2026-04-14 15:34:29,629 - MonitorAgent - INFO - 删除旧版本文件: /mnt/okcomputer/output/models/model_v20260414_153429.pkl
+2026-04-14 15:34:29,630 - MonitorAgent - INFO - 创建新版本: v20260414_153429, 夏普比率: 1.0000
+2026-04-14 15:34:29,631 - MonitorAgent - INFO - 再训练完成: trigger_20260414_153429, 新版本: v20260414_153429
+2026-04-14 15:34:29,633 - MonitorAgent - WARNING - 夏普比率 -233.9547 低于阈值 0.5
+2026-04-14 15:34:29,633 - MonitorAgent - WARNING - 最大回撤 5.96% 超过阈值 5.00%
+2026-04-14 15:34:29,633 - MonitorAgent - WARNING - 胜率 0.00% 低于目标 55.00%
+2026-04-14 15:34:29,633 - MonitorAgent - WARNING - 盈亏比 0.0000 低于目标 1.5
+2026-04-14 15:34:29,786 - MonitorAgent - WARNING - 检测到数据漂移! KL散度: 19.4327, 漂移特征数: 180
+2026-04-14 15:34:29,788 - MonitorAgent - WARNING - 触发再训练: data_drift, 值: 19.4327
+2026-04-14 15:34:29,790 - MonitorAgent - INFO - 开始再训练: trigger_20260414_153429
+2026-04-14 15:34:29,839 - MonitorAgent - INFO - 删除旧版本文件: /mnt/okcomputer/output/models/model_v20260414_153429.pkl
+2026-04-14 15:34:29,840 - MonitorAgent - INFO - 创建新版本: v20260414_153429, 夏普比率: 1.0000
+2026-04-14 15:34:29,841 - MonitorAgent - INFO - 再训练完成: trigger_20260414_153429, 新版本: v20260414_153429
+2026-04-14 15:34:29,842 - MonitorAgent - WARNING - 夏普比率 -179.6791 低于阈值 0.5
+2026-04-14 15:34:29,843 - MonitorAgent - WARNING - 最大回撤 6.74% 超过阈值 5.00%
+2026-04-14 15:34:29,843 - MonitorAgent - WARNING - 胜率 0.00% 低于目标 55.00%
+2026-04-14 15:34:29,843 - MonitorAgent - WARNING - 盈亏比 0.0000 低于目标 1.5
+2026-04-14 15:34:29,994 - MonitorAgent - WARNING - 检测到数据漂移! KL散度: 19.4326, 漂移特征数: 180
+2026-04-14 15:34:29,996 - MonitorAgent - WARNING - 触发再训练: data_drift, 值: 19.4326
+2026-04-14 15:34:29,998 - MonitorAgent - INFO - 开始再训练: trigger_20260414_153429
+2026-04-14 15:34:30,036 - MonitorAgent - INFO - 删除旧版本文件: /mnt/okcomputer/output/models/model_v20260414_153429.pkl
+2026-04-14 15:34:30,037 - MonitorAgent - INFO - 创建新版本: v20260414_153429, 夏普比率: 1.0000
+2026-04-14 15:34:30,038 - MonitorAgent - INFO - 再训练完成: trigger_20260414_153429, 新版本: v20260414_153429
+2026-04-14 15:34:30,040 - MonitorAgent - WARNING - 夏普比率 -121.2388 低于阈值 0.5
+2026-04-14 15:34:30,040 - MonitorAgent - WARNING - 最大回撤 7.38% 超过阈值 5.00%
+2026-04-14 15:34:30,040 - MonitorAgent - WARNING - 胜率 0.00% 低于目标 55.00%
+2026-04-14 15:34:30,040 - MonitorAgent - WARNING - 盈亏比 0.0000 低于目标 1.5
+2026-04-14 15:34:30,191 - MonitorAgent - WARNING - 检测到数据漂移! KL散度: 19.4944, 漂移特征数: 180
+2026-04-14 15:34:30,192 - MonitorAgent - WARNING - 触发再训练: data_drift, 值: 19.4944
+2026-04-14 15:34:30,194 - MonitorAgent - INFO - 开始再训练: trigger_20260414_153430
+2026-04-14 15:34:30,196 - MonitorAgent - INFO - 创建新版本: v20260414_153430, 夏普比率: 1.0000
+2026-04-14 15:34:30,197 - MonitorAgent - INFO - 再训练完成: trigger_20260414_153430, 新版本: v20260414_153430
+2026-04-14 15:34:30,199 - MonitorAgent - WARNING - 夏普比率 -88.1455 低于阈值 0.5
+2026-04-14 15:34:30,199 - MonitorAgent - WARNING - 最大回撤 7.90% 超过阈值 5.00%
+2026-04-14 15:34:30,199 - MonitorAgent - WARNING - 胜率 0.00% 低于目标 55.00%
+2026-04-14 15:34:30,199 - MonitorAgent - WARNING - 盈亏比 0.0000 低于目标 1.5
+2026-04-14 15:34:30,351 - MonitorAgent - WARNING - 检测到数据漂移! KL散度: 19.4944, 漂移特征数: 180
+2026-04-14 15:34:30,353 - MonitorAgent - WARNING - 触发再训练: data_drift, 值: 19.4944
+2026-04-14 15:34:30,355 - MonitorAgent - INFO - 开始再训练: trigger_20260414_153430
+2026-04-14 15:34:30,357 - MonitorAgent - INFO - 创建新版本: v20260414_153430, 夏普比率: 1.0000
+2026-04-14 15:34:30,357 - MonitorAgent - INFO - 再训练完成: trigger_20260414_153430, 新版本: v20260414_153430
+2026-04-14 15:34:30,359 - MonitorAgent - WARNING - 夏普比率 -64.3931 低于阈值 0.5
+2026-04-14 15:34:30,359 - MonitorAgent - WARNING - 最大回撤 7.38% 超过阈值 5.00%
+2026-04-14 15:34:30,360 - MonitorAgent - WARNING - 胜率 0.00% 低于目标 55.00%
+2026-04-14 15:34:30,360 - MonitorAgent - WARNING - 盈亏比 0.0000 低于目标 1.5
+2026-04-14 15:34:30,509 - MonitorAgent - WARNING - 检测到数据漂移! KL散度: 19.4944, 漂移特征数: 180
+2026-04-14 15:34:30,511 - MonitorAgent - WARNING - 触发再训练: data_drift, 值: 19.4944
+2026-04-14 15:34:30,513 - MonitorAgent - INFO - 开始再训练: trigger_20260414_153430
+2026-04-14 15:34:30,515 - MonitorAgent - INFO - 创建新版本: v20260414_153430, 夏普比率: 1.0000
+2026-04-14 15:34:30,516 - MonitorAgent - INFO - 再训练完成: trigger_20260414_153430, 新版本: v20260414_153430
+2026-04-14 15:34:30,518 - MonitorAgent - WARNING - 夏普比率 -47.7941 低于阈值 0.5
+2026-04-14 15:34:30,518 - MonitorAgent - WARNING - 最大回撤 6.64% 超过阈值 5.00%
+2026-04-14 15:34:30,518 - MonitorAgent - WARNING - 胜率 0.00% 低于目标 55.00%
+2026-04-14 15:34:30,518 - MonitorAgent - WARNING - 盈亏比 0.0000 低于目标 1.5
+2026-04-14 15:34:30,710 - MonitorAgent - WARNING - 检测到数据漂移! KL散度: 19.7892, 漂移特征数: 180
+2026-04-14 15:34:30,712 - MonitorAgent - WARNING - 触发再训练: data_drift, 值: 19.7892
+2026-04-14 15:34:30,714 - MonitorAgent - INFO - 开始再训练: trigger_20260414_153430
+2026-04-14 15:34:30,753 - MonitorAgent - INFO - 删除旧版本文件: /mnt/okcomputer/output/models/model_v20260414_153430.pkl
+2026-04-14 15:34:30,754 - MonitorAgent - INFO - 创建新版本: v20260414_153430, 夏普比率: 1.0000
+2026-04-14 15:34:30,755 - MonitorAgent - INFO - 再训练完成: trigger_20260414_153430, 新版本: v20260414_153430
+2026-04-14 15:34:30,757 - MonitorAgent - WARNING - 夏普比率 -36.7516 低于阈值 0.5
+2026-04-14 15:34:30,757 - MonitorAgent - WARNING - 最大回撤 5.80% 超过阈值 5.00%
+2026-04-14 15:34:30,757 - MonitorAgent - WARNING - 胜率 0.00% 低于目标 55.00%
+2026-04-14 15:34:30,758 - MonitorAgent - WARNING - 盈亏比 0.0000 低于目标 1.5
+2026-04-14 15:34:30,912 - MonitorAgent - WARNING - 检测到数据漂移! KL散度: 19.9150, 漂移特征数: 180
+2026-04-14 15:34:30,914 - MonitorAgent - WARNING - 触发再训练: data_drift, 值: 19.9150
+2026-04-14 15:34:30,916 - MonitorAgent - INFO - 开始再训练: trigger_20260414_153430
+2026-04-14 15:34:30,972 - MonitorAgent - INFO - 删除旧版本文件: /mnt/okcomputer/output/models/model_v20260414_153430.pkl
+2026-04-14 15:34:30,973 - MonitorAgent - INFO - 创建新版本: v20260414_153430, 夏普比率: 1.0000
+2026-04-14 15:34:30,974 - MonitorAgent - INFO - 再训练完成: trigger_20260414_153430, 新版本: v20260414_153430
+2026-04-14 15:34:30,976 - MonitorAgent - WARNING - 夏普比率 -29.1149 低于阈值 0.5
+2026-04-14 15:34:30,976 - MonitorAgent - WARNING - 胜率 0.00% 低于目标 55.00%
+2026-04-14 15:34:30,977 - MonitorAgent - WARNING - 盈亏比 0.0000 低于目标 1.5
+2026-04-14 15:34:31,130 - MonitorAgent - WARNING - 检测到数据漂移! KL散度: 19.9148, 漂移特征数: 180
+2026-04-14 15:34:31,132 - MonitorAgent - WARNING - 触发再训练: data_drift, 值: 19.9148
+2026-04-14 15:34:31,135 - MonitorAgent - INFO - 开始再训练: trigger_20260414_153431
+2026-04-14 15:34:31,136 - MonitorAgent - INFO - 创建新版本: v20260414_153431, 夏普比率: 1.0000
+2026-04-14 15:34:31,137 - MonitorAgent - INFO - 再训练完成: trigger_20260414_153431, 新版本: v20260414_153431
+2026-04-14 15:34:31,139 - MonitorAgent - WARNING - 夏普比率 -23.0775 低于阈值 0.5
+2026-04-14 15:34:31,139 - MonitorAgent - WARNING - 胜率 10.00% 低于目标 55.00%
+2026-04-14 15:34:31,140 - MonitorAgent - WARNING - 盈亏比 0.0540 低于目标 1.5
+2026-04-14 15:34:31,294 - MonitorAgent - WARNING - 检测到数据漂移! KL散度: 19.9146, 漂移特征数: 180
+2026-04-14 15:34:31,296 - MonitorAgent - WARNING - 触发再训练: data_drift, 值: 19.9146
+2026-04-14 15:34:31,298 - MonitorAgent - INFO - 开始再训练: trigger_20260414_153431
+2026-04-14 15:34:31,300 - MonitorAgent - INFO - 创建新版本: v20260414_153431, 夏普比率: 1.0000
+2026-04-14 15:34:31,301 - MonitorAgent - INFO - 再训练完成: trigger_20260414_153431, 新版本: v20260414_153431
+2026-04-14 15:34:31,303 - MonitorAgent - WARNING - 夏普比率 -18.2612 低于阈值 0.5
+2026-04-14 15:34:31,303 - MonitorAgent - WARNING - 胜率 20.00% 低于目标 55.00%
+2026-04-14 15:34:31,303 - MonitorAgent - WARNING - 盈亏比 0.1163 低于目标 1.5
+2026-04-14 15:34:31,457 - MonitorAgent - WARNING - 检测到数据漂移! KL散度: 19.9144, 漂移特征数: 180
+2026-04-14 15:34:31,459 - MonitorAgent - WARNING - 触发再训练: data_drift, 值: 19.9144
+2026-04-14 15:34:31,462 - MonitorAgent - INFO - 开始再训练: trigger_20260414_153431
+2026-04-14 15:34:31,464 - MonitorAgent - INFO - 创建新版本: v20260414_153431, 夏普比率: 1.0000
+2026-04-14 15:34:31,465 - MonitorAgent - INFO - 再训练完成: trigger_20260414_153431, 新版本: v20260414_153431
+2026-04-14 15:34:31,467 - MonitorAgent - WARNING - 夏普比率 -14.4768 低于阈值 0.5
+2026-04-14 15:34:31,467 - MonitorAgent - WARNING - 胜率 30.00% 低于目标 55.00%
+2026-04-14 15:34:31,467 - MonitorAgent - WARNING - 盈亏比 0.1549 低于目标 1.5
+2026-04-14 15:34:31,624 - MonitorAgent - WARNING - 检测到数据漂移! KL散度: 19.9141, 漂移特征数: 180
+2026-04-14 15:34:31,631 - MonitorAgent - WARNING - 触发再训练: data_drift, 值: 19.9141
+2026-04-14 15:34:31,634 - MonitorAgent - INFO - 开始再训练: trigger_20260414_153431
+2026-04-14 15:34:31,664 - MonitorAgent - INFO - 删除旧版本文件: /mnt/okcomputer/output/models/model_v20260414_153431.pkl
+2026-04-14 15:34:31,665 - MonitorAgent - INFO - 创建新版本: v20260414_153431, 夏普比率: 1.0000
+2026-04-14 15:34:31,666 - MonitorAgent - INFO - 再训练完成: trigger_20260414_153431, 新版本: v20260414_153431
+2026-04-14 15:34:31,668 - MonitorAgent - WARNING - 夏普比率 -11.2555 低于阈值 0.5
+2026-04-14 15:34:31,668 - MonitorAgent - WARNING - 胜率 40.00% 低于目标 55.00%
+2026-04-14 15:34:31,668 - MonitorAgent - WARNING - 盈亏比 0.1962 低于目标 1.5
+2026-04-14 15:34:31,822 - MonitorAgent - WARNING - 检测到数据漂移! KL散度: 19.9137, 漂移特征数: 180
+2026-04-14 15:34:31,831 - MonitorAgent - WARNING - 触发再训练: data_drift, 值: 19.9137
+2026-04-14 15:34:31,834 - MonitorAgent - INFO - 开始再训练: trigger_20260414_153431
+2026-04-14 15:34:31,869 - MonitorAgent - INFO - 删除旧版本文件: /mnt/okcomputer/output/models/model_v20260414_153431.pkl
+2026-04-14 15:34:31,870 - MonitorAgent - INFO - 创建新版本: v20260414_153431, 夏普比率: 1.0000
+2026-04-14 15:34:31,871 - MonitorAgent - INFO - 再训练完成: trigger_20260414_153431, 新版本: v20260414_153431
+2026-04-14 15:34:31,873 - MonitorAgent - WARNING - 夏普比率 -8.7052 低于阈值 0.5
+2026-04-14 15:34:31,873 - MonitorAgent - WARNING - 胜率 50.00% 低于目标 55.00%
+2026-04-14 15:34:31,873 - MonitorAgent - WARNING - 盈亏比 0.2014 低于目标 1.5
+2026-04-14 15:34:32,024 - MonitorAgent - WARNING - 检测到数据漂移! KL散度: 19.9134, 漂移特征数: 180
+2026-04-14 15:34:32,032 - MonitorAgent - WARNING - 触发再训练: data_drift, 值: 19.9134
+2026-04-14 15:34:32,035 - MonitorAgent - INFO - 开始再训练: trigger_20260414_153432
+2026-04-14 15:34:32,037 - MonitorAgent - INFO - 创建新版本: v20260414_153432, 夏普比率: 1.0000
+2026-04-14 15:34:32,038 - MonitorAgent - INFO - 再训练完成: trigger_20260414_153432, 新版本: v20260414_153432
+2026-04-14 15:34:32,040 - MonitorAgent - WARNING - 夏普比率 -5.9840 低于阈值 0.5
+2026-04-14 15:34:32,041 - MonitorAgent - WARNING - 盈亏比 0.2228 低于目标 1.5
+2026-04-14 15:34:32,196 - MonitorAgent - WARNING - 检测到数据漂移! KL散度: 19.9131, 漂移特征数: 180
+2026-04-14 15:34:32,198 - MonitorAgent - WARNING - 触发再训练: data_drift, 值: 19.9131
+2026-04-14 15:34:32,201 - MonitorAgent - INFO - 开始再训练: trigger_20260414_153432
+2026-04-14 15:34:32,203 - MonitorAgent - INFO - 创建新版本: v20260414_153432, 夏普比率: 1.0000
+2026-04-14 15:34:32,204 - MonitorAgent - INFO - 再训练完成: trigger_20260414_153432, 新版本: v20260414_153432
+2026-04-14 15:34:32,206 - MonitorAgent - WARNING - 夏普比率 -2.0667 低于阈值 0.5
+2026-04-14 15:34:32,206 - MonitorAgent - WARNING - 盈亏比 0.3034 低于目标 1.5
+2026-04-14 15:34:32,369 - MonitorAgent - WARNING - 检测到数据漂移! KL散度: 19.9127, 漂移特征数: 180
+2026-04-14 15:34:32,371 - MonitorAgent - WARNING - 触发再训练: data_drift, 值: 19.9127
+2026-04-14 15:34:32,374 - MonitorAgent - INFO - 开始再训练: trigger_20260414_153432
+2026-04-14 15:34:32,376 - MonitorAgent - INFO - 创建新版本: v20260414_153432, 夏普比率: 1.0000
+2026-04-14 15:34:32,377 - MonitorAgent - INFO - 再训练完成: trigger_20260414_153432, 新版本: v20260414_153432
+2026-04-14 15:34:32,379 - MonitorAgent - WARNING - 盈亏比 0.4423 低于目标 1.5
+2026-04-14 15:34:32,538 - MonitorAgent - WARNING - 检测到数据漂移! KL散度: 19.9124, 漂移特征数: 180
+2026-04-14 15:34:32,540 - MonitorAgent - WARNING - 触发再训练: data_drift, 值: 19.9124
+2026-04-14 15:34:32,543 - MonitorAgent - INFO - 开始再训练: trigger_20260414_153432
+2026-04-14 15:34:32,575 - MonitorAgent - INFO - 删除旧版本文件: /mnt/okcomputer/output/models/model_v20260414_153432.pkl
+2026-04-14 15:34:32,576 - MonitorAgent - INFO - 创建新版本: v20260414_153432, 夏普比率: 1.0000
+2026-04-14 15:34:32,577 - MonitorAgent - INFO - 再训练完成: trigger_20260414_153432, 新版本: v20260414_153432
+2026-04-14 15:34:32,579 - MonitorAgent - WARNING - 盈亏比 0.7020 低于目标 1.5
+2026-04-14 15:34:32,739 - MonitorAgent - WARNING - 检测到数据漂移! KL散度: 19.8456, 漂移特征数: 180
+2026-04-14 15:34:32,741 - MonitorAgent - WARNING - 触发再训练: data_drift, 值: 19.8456
+2026-04-14 15:34:32,745 - MonitorAgent - INFO - 开始再训练: trigger_20260414_153432
+2026-04-14 15:34:32,781 - MonitorAgent - INFO - 删除旧版本文件: /mnt/okcomputer/output/models/model_v20260414_153432.pkl
+2026-04-14 15:34:32,782 - MonitorAgent - INFO - 创建新版本: v20260414_153432, 夏普比率: 1.0000
+2026-04-14 15:34:32,783 - MonitorAgent - INFO - 再训练完成: trigger_20260414_153432, 新版本: v20260414_153432
+2026-04-14 15:34:32,938 - MonitorAgent - WARNING - 检测到数据漂移! KL散度: 19.7683, 漂移特征数: 180
+2026-04-14 15:34:32,940 - MonitorAgent - WARNING - 触发再训练: data_drift, 值: 19.7683
+2026-04-14 15:34:32,943 - MonitorAgent - INFO - 开始再训练: trigger_20260414_153432
+2026-04-14 15:34:32,974 - MonitorAgent - INFO - 删除旧版本文件: /mnt/okcomputer/output/models/model_v20260414_153432.pkl
+2026-04-14 15:34:32,975 - MonitorAgent - INFO - 创建新版本: v20260414_153432, 夏普比率: 1.0000
+2026-04-14 15:34:32,976 - MonitorAgent - INFO - 再训练完成: trigger_20260414_153432, 新版本: v20260414_153432
+2026-04-14 15:34:33,131 - MonitorAgent - WARNING - 检测到数据漂移! KL散度: 19.7679, 漂移特征数: 180
+2026-04-14 15:34:33,133 - MonitorAgent - WARNING - 触发再训练: data_drift, 值: 19.7679
+2026-04-14 15:34:33,136 - MonitorAgent - INFO - 开始再训练: trigger_20260414_153433
+2026-04-14 15:34:33,139 - MonitorAgent - INFO - 创建新版本: v20260414_153433, 夏普比率: 1.0000
+2026-04-14 15:34:33,140 - MonitorAgent - INFO - 再训练完成: trigger_20260414_153433, 新版本: v20260414_153433
+2026-04-14 15:34:33,293 - MonitorAgent - WARNING - 检测到数据漂移! KL散度: 19.7676, 漂移特征数: 180
+2026-04-14 15:34:33,295 - MonitorAgent - WARNING - 触发再训练: data_drift, 值: 19.7676
+2026-04-14 15:34:33,298 - MonitorAgent - INFO - 开始再训练: trigger_20260414_153433
+2026-04-14 15:34:33,301 - MonitorAgent - INFO - 创建新版本: v20260414_153433, 夏普比率: 1.0000
+2026-04-14 15:34:33,302 - MonitorAgent - INFO - 再训练完成: trigger_20260414_153433, 新版本: v20260414_153433
+2026-04-14 15:34:33,457 - MonitorAgent - WARNING - 检测到数据漂移! KL散度: 19.7673, 漂移特征数: 180
+2026-04-14 15:34:33,459 - MonitorAgent - WARNING - 触发再训练: data_drift, 值: 19.7673
+2026-04-14 15:34:33,462 - MonitorAgent - INFO - 开始再训练: trigger_20260414_153433
+2026-04-14 15:34:33,465 - MonitorAgent - INFO - 创建新版本: v20260414_153433, 夏普比率: 1.0000
+2026-04-14 15:34:33,466 - MonitorAgent - INFO - 再训练完成: trigger_20260414_153433, 新版本: v20260414_153433
+2026-04-14 15:34:33,626 - MonitorAgent - WARNING - 检测到数据漂移! KL散度: 19.7669, 漂移特征数: 180
+2026-04-14 15:34:33,632 - MonitorAgent - WARNING - 触发再训练: data_drift, 值: 19.7669
+2026-04-14 15:34:33,636 - MonitorAgent - INFO - 开始再训练: trigger_20260414_153433
+2026-04-14 15:34:33,666 - MonitorAgent - INFO - 删除旧版本文件: /mnt/okcomputer/output/models/model_v20260414_153433.pkl
+2026-04-14 15:34:33,667 - MonitorAgent - INFO - 创建新版本: v20260414_153433, 夏普比率: 1.0000
+2026-04-14 15:34:33,668 - MonitorAgent - INFO - 再训练完成: trigger_20260414_153433, 新版本: v20260414_153433
+2026-04-14 15:34:33,823 - MonitorAgent - WARNING - 检测到数据漂移! KL散度: 19.7696, 漂移特征数: 180
+2026-04-14 15:34:33,845 - MonitorAgent - WARNING - 触发再训练: data_drift, 值: 19.7696
+2026-04-14 15:34:33,849 - MonitorAgent - INFO - 开始再训练: trigger_20260414_153433
+2026-04-14 15:34:33,923 - MonitorAgent - INFO - 删除旧版本文件: /mnt/okcomputer/output/models/model_v20260414_153433.pkl
+2026-04-14 15:34:33,924 - MonitorAgent - INFO - 创建新版本: v20260414_153433, 夏普比率: 1.0000
+2026-04-14 15:34:33,926 - MonitorAgent - INFO - 再训练完成: trigger_20260414_153433, 新版本: v20260414_153433
+2026-04-14 15:34:34,081 - MonitorAgent - WARNING - 检测到数据漂移! KL散度: 19.7696, 漂移特征数: 180
+2026-04-14 15:34:34,084 - MonitorAgent - WARNING - 触发再训练: data_drift, 值: 19.7696
+2026-04-14 15:34:34,087 - MonitorAgent - INFO - 开始再训练: trigger_20260414_153434
+2026-04-14 15:34:34,090 - MonitorAgent - INFO - 创建新版本: v20260414_153434, 夏普比率: 1.0000
+2026-04-14 15:34:34,091 - MonitorAgent - INFO - 再训练完成: trigger_20260414_153434, 新版本: v20260414_153434
+2026-04-14 15:34:34,092 - MonitorAgent - INFO - ============================================================
+2026-04-14 15:34:34,092 - MonitorAgent - INFO - 监控演示完成
+2026-04-14 15:34:34,092 - MonitorAgent - INFO - ============================================================
